@@ -1,16 +1,17 @@
 maior = float()
 menor = float()
 soma = 0
+medição: any 
 for cont in range (8):
     temperatura = float(input(f"digite a {cont + 1} medição:"))
-    soma += 
+    soma += medição 
     if cont == 0:
-      maior = temperatura 
-      menor = temperatura
+      maior = medição 
+      menor = medição
 
-    if temperatura > maior: 
-      maior = temperatura
-    if temperatura < menor: 
+    if medição > maior: 
+      maior = medição
+    if medição < menor: 
      menor = temperatura 
     if temperatura > 100:
       acima_100 += 1 
